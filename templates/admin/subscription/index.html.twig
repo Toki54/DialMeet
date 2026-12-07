@@ -1,0 +1,50 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Gestion des abonnements
+{% endblock %}
+
+{% block stylesheets %}<link rel="stylesheet" href="{{ asset('css/admin.css') }}">{% endblock %}
+
+{% block body %}
+	<section class="admin-page">
+		<header class="admin-hero"><div><div class="admin-kicker">Administration</div><h1 class="admin-title">Abonnements</h1><p class="admin-subtitle">Suivez et corrigez les accès Premium.</p></div><a class="admin-primary" href="{{ path('admin_dashboard') }}">Tableau de bord</a></header>
+		{% for message in app.flashes('success') %}<div class="admin-flash">{{ message }}</div>{% endfor %}
+		<section class="admin-panel">
+
+	<table class="admin-table">
+		<thead>
+			<tr>
+				<th>ID</th>
+				<th>Utilisateur</th>
+				<th>Plan</th>
+				<th>Début</th>
+				<th>Fin</th>
+				<th>État</th><th>Actions</th>
+			</tr>
+		</thead>
+		<tbody>
+			{% for subscription in subscriptions %}
+				<tr>
+					<td>{{ subscription.id }}</td>
+					<td>{{ subscription.user.pseudo }}</td>
+					<td>{{ subscription.plan }}</td>
+					<td>{{ subscription.startDate|date('d/m/Y') }}</td>
+					<td>{{ subscription.endDate|date('d/m/Y') }}</td>
+					<td>{{ subscription.active ? 'Actif' : 'Inactif' }}</td><td>
+						<a href="{{ path('admin_subscriptions_edit', {id: subscription.id}) }}">Modifier</a>
+						|
+						<form method="post" action="{{ path('admin_subscriptions_delete', {id: subscription.id}) }}" class="d-inline" onsubmit="return confirm('Supprimer cet abonnement ?')">
+							<input type="hidden" name="_token" value="{{ csrf_token('delete_subscription' ~ subscription.id) }}">
+							<button type="submit" class="btn btn-link p-0">Supprimer</button>
+						</form>
+					</td>
+				</tr>
+			{% else %}
+				<tr>
+					<td colspan="7">Aucun abonnement trouvé.</td>
+				</tr>
+			{% endfor %}
+		</tbody>
+	</table></section></section>
+{% endblock %}
+

@@ -1,0 +1,7 @@
+liip_imagine:
+    driver: gd
+    filter_sets:
+        cache: ~
+        blur:
+            filters:
+                blur: ~
