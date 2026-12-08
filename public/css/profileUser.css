@@ -65,7 +65,7 @@
     height: 18rem;
     border-radius: 50%;
     content: "";
-    background: radial-gradient(ellipse, transparent 0 39%, rgba(204, 132, 234, .45) 40% 52%, rgba(113, 8, 166, .85) 53% 66%, transparent 67%);
+    background: radial-gradient(ellipse, transparent 0 39%, rgba(68, 146, 177, .45) 40% 52%, rgba(21, 111, 145, .85) 53% 66%, transparent 67%);
     transform: rotate(-18deg);
     pointer-events: none;
 }
@@ -103,8 +103,8 @@
     border: 3px solid var(--purple);
     border-radius: 1.5rem;
     object-fit: cover;
-    background: #eee7ed;
-    box-shadow: 0 8px 17px rgba(67, 14, 98, .18);
+    background: #dce7ed;
+    box-shadow: 0 8px 17px rgba(7, 63, 88, .18);
 }
 
 .profile-meta {
@@ -117,10 +117,10 @@
 .meta-item {
     min-height: 4.7rem;
     padding: .7rem .85rem;
-    border: 1px solid rgba(117, 25, 167, .28);
+    border: 1px solid rgba(21, 111, 145, .28);
     border-radius: 1rem;
     background: rgba(255, 255, 255, .68);
-    box-shadow: 0 4px 9px rgba(59, 12, 88, .08);
+    box-shadow: 0 4px 9px rgba(7, 63, 88, .08);
 }
 
 .meta-label {
@@ -141,17 +141,17 @@
 .divider {
     height: 2px;
     margin: 1.25rem 0;
-    background: linear-gradient(90deg, rgba(188, 110, 225, .15), rgba(188, 110, 225, .8), rgba(188, 110, 225, .15));
+    background: linear-gradient(90deg, rgba(68, 146, 177, .15), rgba(68, 146, 177, .8), rgba(68, 146, 177, .15));
 }
 
 .bio-text {
     min-height: 6.2rem;
     margin: 0;
     padding: .85rem;
-    border: 1px solid rgba(117, 25, 167, .2);
+    border: 1px solid rgba(21, 111, 145, .2);
     border-radius: 1rem;
     color: var(--ink-soft);
-    background: rgba(249, 236, 248, .65);
+    background: rgba(225, 235, 241, .65);
 }
 
 .actions {
@@ -163,11 +163,11 @@
 .btn-like {
     color: var(--purple-deep);
     border-color: var(--purple);
-    background: #f8e6ff;
+    background: #e5eef3;
 }
 
 .btn-like:hover:not(:disabled) {
-    background: #efd0fa;
+    background: #d4e3ec;
 }
 
 .btn-like:disabled {
@@ -194,12 +194,12 @@
 
 .like-alert.info {
     color: var(--purple-deep);
-    background: #f6eaff;
+    background: #e5eef3;
 }
 
 .like-alert.error {
-    color: #8e254e;
-    background: #fff0f5;
+    color: #a54b4f;
+    background: #fff2d9;
 }
 
 .photo-gallery {
@@ -214,7 +214,7 @@
     border: 2px solid var(--purple);
     border-radius: 1rem;
     object-fit: cover;
-    background: #eee7ed;
+    background: #dce7ed;
     cursor: pointer;
     transition: transform .18s ease;
 }
@@ -247,7 +247,7 @@
     display: none;
     place-items: center;
     padding: 2rem;
-    background: rgba(34, 7, 59, .88);
+    background: rgba(3, 39, 60, .88);
 }
 
 .profile-lightbox.is-open {
@@ -268,10 +268,10 @@
 
 .profile-lightbox-image {
     display: none;
-    border: 2px solid #e6c6f4;
+    border: 2px solid #d4e3ec;
     border-radius: var(--radius);
     object-fit: contain;
-    background: #19082e;
+    background: #021b2d;
 }
 
 .profile-lightbox-image.is-active {
@@ -355,7 +355,7 @@
 
 /* Profil public : même panneau sombre et liserés fuchsia que le profil personnel. */
 .profile-title {
-    background: linear-gradient(90deg, #fff 0 45%, #ff1685 62%);
+    background: linear-gradient(90deg, #fff 0 45%, #f2bb42 62%);
     -webkit-background-clip: text;
     background-clip: text;
     color: transparent;
@@ -363,23 +363,23 @@
 
 .profile-header p,
 .bio-text {
-    color: #e5d5de;
+    color: #dce8ef;
 }
 
 .premium-badge-header {
-    border: 1px solid #ff86bf;
-    background: linear-gradient(135deg, #ff399b, #c9005d);
-    box-shadow: 0 0 12px rgba(255, 22, 133, .35);
+    border: 1px solid #f4c34d;
+    background: linear-gradient(135deg, #f2bb42, #c88d1d);
+    box-shadow: 0 0 12px rgba(242, 187, 66, .35);
 }
 
 .profile-page .card.panel {
     border-color: var(--line-strong);
-    background: linear-gradient(132deg, rgba(38, 33, 37, .96), rgba(29, 25, 28, .93));
+    background: linear-gradient(132deg, rgba(4, 48, 73, .96), rgba(2, 29, 47, .93));
     box-shadow: var(--shadow);
 }
 
 .profile-page .card.panel::after {
-    background: radial-gradient(ellipse, transparent 0 37%, rgba(255, 106, 179, .52) 40% 48%, rgba(255, 0, 109, .85) 49% 62%, transparent 65%);
+    background: radial-gradient(ellipse, transparent 0 37%, rgba(242, 187, 66, .52) 40% 48%, rgba(242, 187, 66, .85) 49% 62%, transparent 65%);
 }
 
 .panel-title {
@@ -388,24 +388,24 @@
 }
 
 .panel-title::before {
-    filter: drop-shadow(0 0 5px rgba(255, 22, 133, .4));
+    filter: drop-shadow(0 0 5px rgba(242, 187, 66, .4));
 }
 
 .avatar,
 .photo-thumbnail {
     border-color: var(--purple);
-    background: #151317;
-    box-shadow: 0 8px 18px rgba(0, 0, 0, .48), 0 0 12px rgba(255, 22, 133, .2);
+    background: #031f33;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, .48), 0 0 12px rgba(242, 187, 66, .2);
 }
 
 .meta-item {
-    border-color: rgba(255, 190, 219, .58);
-    background: linear-gradient(135deg, rgba(68, 57, 63, .86), rgba(38, 32, 37, .93));
+    border-color: rgba(177, 210, 223, .58);
+    background: linear-gradient(135deg, rgba(5, 54, 79, .86), rgba(4, 48, 73, .93));
     box-shadow: inset 0 1px rgba(255, 255, 255, .09), 0 5px 12px rgba(0, 0, 0, .25);
 }
 
 .meta-label {
-    color: #fff0f7;
+    color: #eef6fa;
 }
 
 .meta-value {
@@ -413,26 +413,26 @@
 }
 
 .divider {
-    background: linear-gradient(90deg, rgba(255, 22, 133, .18), rgba(255, 22, 133, .95), rgba(255, 22, 133, .18));
-    box-shadow: 0 0 8px rgba(255, 22, 133, .32);
+    background: linear-gradient(90deg, rgba(242, 187, 66, .18), rgba(242, 187, 66, .95), rgba(242, 187, 66, .18));
+    box-shadow: 0 0 8px rgba(242, 187, 66, .32);
 }
 
 .bio-text {
-    border-color: rgba(255, 190, 219, .62);
-    background: linear-gradient(135deg, rgba(70, 58, 65, .86), rgba(41, 34, 39, .93));
+    border-color: rgba(177, 210, 223, .62);
+    background: linear-gradient(135deg, rgba(5, 54, 79, .86), rgba(4, 48, 73, .93));
     box-shadow: inset 0 1px rgba(255, 255, 255, .09), 0 5px 12px rgba(0, 0, 0, .22);
 }
 
 .btn-like {
     color: #fff;
-    border-color: #ff58aa;
-    background: linear-gradient(135deg, #ff399b, #c9005d);
-    box-shadow: 0 8px 18px rgba(255, 22, 133, .28);
+    border-color: #f8c95d;
+    background: linear-gradient(135deg, #f2bb42, #c88d1d);
+    box-shadow: 0 8px 18px rgba(242, 187, 66, .28);
 }
 
 .btn-like:hover:not(:disabled) {
     color: #fff;
-    background: linear-gradient(135deg, #ff56aa, #de0068);
+    background: linear-gradient(135deg, #f8c95d, #c88d1d);
 }
 
 .like-alert.success {
@@ -441,29 +441,29 @@
 }
 
 .like-alert.info {
-    color: #ffe0f0;
-    background: rgba(104, 35, 73, .78);
+    color: #e5eef3;
+    background: rgba(6, 61, 86, .78);
 }
 
 .like-alert.error {
-    color: #ffd3e0;
-    background: rgba(121, 32, 69, .78);
+    color: #ffe1b8;
+    background: rgba(6, 61, 86, .78);
 }
 
 .profile-lightbox {
-    background: rgba(12, 9, 11, .92);
+    background: rgba(0, 19, 32, .92);
     backdrop-filter: blur(7px);
 }
 
 .profile-lightbox-image {
     border-color: var(--purple);
-    background: #151317;
-    box-shadow: 0 0 28px rgba(255, 22, 133, .25);
+    background: #031f33;
+    box-shadow: 0 0 28px rgba(242, 187, 66, .25);
 }
 
 .profile-lightbox-close,
 .profile-lightbox-nav {
-    border: 1px solid #ff80bd;
-    background: linear-gradient(135deg, #ff399b, #c9005d);
-    box-shadow: 0 8px 20px rgba(0, 0, 0, .46), 0 0 12px rgba(255, 22, 133, .35);
+    border: 1px solid #f4c34d;
+    background: linear-gradient(135deg, #f2bb42, #c88d1d);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, .46), 0 0 12px rgba(242, 187, 66, .35);
 }

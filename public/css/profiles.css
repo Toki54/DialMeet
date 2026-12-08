@@ -30,8 +30,8 @@
 	margin-bottom: 2.65rem;
 	border-radius: 1.5rem;
 	color: #fff;
-	background: linear-gradient(115deg, #350057, #63029a 63%, #39005e);
-	box-shadow: 0 14px 28px rgba(56, 9, 83, 0.19);
+	background: linear-gradient(115deg, #00344f, #075271 63%, #00334d);
+	box-shadow: 0 14px 28px rgba(7, 63, 88, 0.19);
 }
 .filter-header {
     display: flex;
@@ -58,14 +58,14 @@
 	color: #fff;
 	background: linear-gradient(
 		135deg,
-		rgba(198, 115, 232, 0.82),
-		rgba(136, 50, 183, 0.8)
+		rgba(68, 146, 177, 0.82),
+		rgba(21, 111, 145, 0.8)
 	);
 	font-weight: 700;
 	box-shadow: inset 0 1px rgba(255, 255, 255, 0.3);
 }
 .toggle-filter-btn:hover {
-	background: linear-gradient(135deg, #cd80e8, #913cbc);
+	background: linear-gradient(135deg, #78b4c9, #167895);
 }
 #filterContent {
 	padding: 0 1.75rem 1.5rem;
@@ -117,7 +117,7 @@
 	padding: 0.42rem;
 	border-color: rgba(255, 255, 255, 0.55);
 	color: var(--ink);
-	background: #fffaf8;
+	background: #f7fbfd;
 }
 .filter-actions {
 	display: flex;
@@ -125,17 +125,17 @@
 	margin-top: 0.9rem;
 }
 .filter-actions .btn-primary {
-    border-color: #ff6bb1;
+    border-color: #f4c34d;
         border-radius: 0.9rem;
         padding: 0.68rem 1.1rem;
         color: #fff !important;
         font-size: 14pt;
-        background: linear-gradient(135deg, #ff399b, #c9005d);
-        box-shadow: 0 8px 18px rgba(255, 22, 133, .28);
+        background: linear-gradient(135deg, #f2bb42, #c88d1d);
+        box-shadow: 0 8px 18px rgba(242, 187, 66, .28);
 }
 .filter-actions .btn-primary:hover {
 	color: var(--purple-deep) !important;
-	background: #f7e4ff;
+	background: #e5eef3;
 }
 .profiles-grid {
 	display: grid;
@@ -177,7 +177,7 @@
 	width: 100%;
 	aspect-ratio: 0.94;
 	border-radius: 1.2rem;
-	background: #f1e7dd;
+	background: #d7e4ea;
 }
 .avatar-wrap img {
 	width: 100%;
@@ -196,11 +196,11 @@
 	width: 35px;
 	height: 35px;
 	place-items: center;
-	border: 2px solid #fad808;
+	border: 2px solid #f2bb42;
 	border-radius: 50%;
 	background: var(--purple);
 	font-size: 20px;
-	box-shadow: 0 6px 12px rgba(83, 5, 131, 0.3);
+	box-shadow: 0 6px 12px rgba(7, 63, 88, 0.3);
 }
 .premium-badge {
 	display: none;
@@ -248,7 +248,7 @@
 .pill {
 	padding: 0.05rem 0.26rem;
 	color: var(--ink);
-	background: #f1cce9;
+	background: #c9d9e2;
 }
 .bio {
 	display: -webkit-box;
@@ -308,21 +308,21 @@
 
 /* Liste de profils : déclinaison sombre de l'identité fuchsia. */
 .page-header h1 {
-	background: linear-gradient(90deg, #fff 0 45%, #ff1685 62%);
+	background: linear-gradient(90deg, #fff 0 45%, #f2bb42 62%);
 	-webkit-background-clip: text;
 	background-clip: text;
 	color: transparent;
 }
 .page-header p {
-	color: #ffabdd;
+	color: #d3e1eb;
 }
 .filter-card {
 	border: 2px solid var(--line-strong);
 	background: linear-gradient(
 		115deg,
-		rgba(35, 27, 33, 0.97),
-		rgba(87, 20, 59, 0.95) 63%,
-		rgba(32, 25, 29, 0.97)
+		rgba(4, 48, 73, 0.97),
+		rgba(6, 61, 86, 0.95) 63%,
+		rgba(3, 39, 60, 0.97)
 	);
 	box-shadow: var(--shadow);
 }
@@ -330,55 +330,55 @@
 	color: #fff;
 }
 .toggle-filter-btn {
-	border-color: #ff8bc3;
-	background: linear-gradient(135deg, #ff399b, #c9005d);
+	border-color: #f4c34d;
+	background: linear-gradient(135deg, #f2bb42, #c88d1d);
 	box-shadow:
-		0 0 13px rgba(255, 22, 133, 0.25),
+		0 0 13px rgba(242, 187, 66, 0.25),
 		inset 0 1px rgba(255, 255, 255, 0.3);
 }
 .toggle-filter-btn:hover {
-	background: linear-gradient(135deg, #ff56aa, #df0069);
+	background: linear-gradient(135deg, #f8c95d, #c88d1d);
 }
 .filter-group {
-	border-color: rgba(255, 190, 219, 0.45);
-	background: rgba(18, 14, 17, 0.32);
+	border-color: rgba(177, 210, 223, 0.45);
+	background: rgba(2, 29, 47, 0.32);
 }
 .filter-group select {
-	border-color: rgba(255, 190, 219, 0.62);
+	border-color: rgba(177, 210, 223, 0.62);
 	color: #fff;
-	background: rgba(32, 26, 31, 0.9);
+	background: rgba(3, 39, 60, 0.9);
 }
 .filter-group select option {
 	color: #fff;
-	background: #282126;
+	background: #062b43;
 }
 .filter-actions .btn-primary {
-	border-color: #ff6bb1;
+	border-color: #f4c34d;
 	color: #fff !important;
-	background: linear-gradient(135deg, #ff399b, #c9005d);
-	box-shadow: 0 8px 18px rgba(255, 22, 133, 0.28);
+	background: linear-gradient(135deg, #f2bb42, #c88d1d);
+	box-shadow: 0 8px 18px rgba(242, 187, 66, 0.28);
 }
 .filter-actions .btn-primary:hover {
 	color: #fff !important;
-	background: linear-gradient(135deg, #ff56aa, #df0069);
+	background: linear-gradient(135deg, #f8c95d, #c88d1d);
 }
 .profiles-grid .profile-card {
 	border-color: var(--line-strong);
 	background: linear-gradient(
 		145deg,
-		rgba(43, 36, 41, 0.96),
-		rgba(28, 24, 27, 0.96)
+		rgba(4, 48, 73, 0.96),
+		rgba(2, 29, 47, 0.96)
 	);
 	box-shadow: var(--shadow);
 }
 .avatar-wrap {
-	border: 1px solid rgba(255, 121, 188, 0.55);
-	background: #151317;
+	border: 1px solid rgba(242, 187, 66, 0.55);
+	background: #031f33;
 }
 .premium-dot {
-	border-color: #f914c8;
-	background: linear-gradient(135deg, #f7a9d0, #a31094);
-	box-shadow: 0 6px 15px rgba(255, 22, 133, 0.38);
+	border-color: #f2bb42;
+	background: linear-gradient(135deg, #f4c34d, #167895);
+	box-shadow: 0 6px 15px rgba(242, 187, 66, 0.38);
 }
 .name {
 	color: #fff;
@@ -387,9 +387,9 @@
 .city,
 .search,
 .bio {
-	color: #dfd1dc;
+	color: #d3e1eb;
 }
 .pill {
 	color: #fff;
-	background: rgba(255, 22, 133, 0.32);
+	background: rgba(242, 187, 66, 0.32);
 }

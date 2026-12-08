@@ -1,0 +1,492 @@
+/*
+ * Charte visuelle DialMeet : bleu nuit et or doux.
+ * Cette feuille est volontairement chargée après les styles de chaque page :
+ * elle ne change ni les gabarits ni les interactions existantes.
+ */
+
+:root {
+  --bs-secondary-bg: #e8b13d;
+  --ink: #f8fbff;
+  --ink-soft: #d3e1eb;
+  --purple: #f2bb42;
+  --purple-deep: #c88d1d;
+  --purple-light: #ffd978;
+  --lilac: #063650;
+  --peach: #052b43;
+  --cream: #031f33;
+  --paper: rgba(4, 39, 60, 0.9);
+  --paper-solid: #062b43;
+  --line: rgba(242, 187, 66, 0.48);
+  --line-strong: #e5ae38;
+  --muted: #b9ccd9;
+  --danger: #d44f54;
+  --success: #80c9a1;
+  --shadow: 0 16px 36px rgba(0, 13, 25, 0.46), 0 0 24px rgba(242, 187, 66, 0.1);
+  --shadow-raised: 0 22px 48px rgba(0, 13, 25, 0.62), 0 0 30px rgba(242, 187, 66, 0.16);
+  --button-ink: #06263b;
+}
+
+body {
+  background:
+    radial-gradient(ellipse 42rem 28rem at -8% 21%, rgba(66, 164, 185, 0.18), transparent 62%),
+    radial-gradient(ellipse 31rem 18rem at 91% 33%, rgba(242, 187, 66, 0.14), transparent 62%),
+    radial-gradient(ellipse 42rem 19rem at 71% 104%, rgba(18, 116, 146, 0.24), transparent 64%),
+    linear-gradient(120deg, #001b2d 0%, #003a57 48%, #001827 100%);
+}
+
+body::before {
+  opacity: 0.72;
+  background:
+    linear-gradient(146deg, transparent 0 41%, rgba(242, 187, 66, 0.12) 41.2% 42.3%, transparent 42.7% 100%),
+    linear-gradient(24deg, transparent 0 74%, rgba(242, 187, 66, 0.1) 74.2% 75.2%, transparent 75.6% 100%),
+    radial-gradient(circle at 15% 58%, rgba(255, 255, 255, 0.08) 0 0.7px, transparent 1px);
+  background-size: auto, auto, 17px 17px;
+}
+
+a,
+.terms-link,
+.label-text a,
+.auth-footer a {
+  color: var(--purple-light);
+}
+
+a:hover,
+.terms-link:hover,
+.label-text a:hover,
+.auth-footer a:hover {
+  color: #fff;
+}
+
+::selection {
+  color: var(--button-ink);
+  background: var(--purple);
+}
+
+:focus-visible {
+  outline-color: rgba(255, 217, 120, 0.68);
+}
+
+/* Bandeau et navigation */
+.site-header h1::before {
+  color: var(--purple);
+  text-shadow: 0 0 12px rgba(242, 187, 66, 0.7);
+}
+
+.site-header h1::after {
+  border-color: #f7ca59;
+  color: var(--button-ink);
+  background: linear-gradient(135deg, #ffd976, #d99a24);
+  box-shadow: 0 0 16px rgba(242, 187, 66, 0.38), inset 0 1px rgba(255, 255, 255, 0.42);
+}
+
+.navbar {
+  border-color: var(--line-strong);
+  background: linear-gradient(110deg, rgba(1, 30, 48, 0.96), rgba(5, 54, 79, 0.92));
+  box-shadow: 0 14px 30px rgba(0, 10, 19, 0.5), inset 0 1px rgba(255, 255, 255, 0.1), 0 0 24px rgba(242, 187, 66, 0.1);
+}
+
+.nav-list a {
+  color: #f9fcff;
+}
+
+.nav-list a:hover,
+.nav-list a:focus-visible {
+  color: #fff;
+  background: rgba(242, 187, 66, 0.16);
+}
+
+.nav-list a[href="/profile"]::after {
+  background: var(--purple);
+  box-shadow: 0 0 8px rgba(242, 187, 66, 0.72);
+}
+
+.nav-list a.nav-subscribed {
+  color: var(--button-ink);
+  border-color: #f8d16b;
+  background: linear-gradient(135deg, #ffd970, #d99a24);
+  box-shadow: 0 8px 17px rgba(242, 187, 66, 0.34), inset 0 1px rgba(255, 255, 255, 0.38);
+}
+
+.nav-list a.nav-subscribed:hover {
+  color: var(--button-ink);
+  background: linear-gradient(135deg, #ffe49b, #e3aa35);
+}
+
+.hamburger span {
+  background: var(--purple-light);
+}
+
+/* Actions, formulaires et messages communs */
+.btn-primary,
+.admin-primary,
+#payBtn,
+.filter-actions .btn-primary,
+.save-profile-btn,
+.plan-btn {
+  color: var(--button-ink) !important;
+  border-color: #f9d36b;
+  background: linear-gradient(135deg, #ffdc79, #d99a23);
+  box-shadow: 0 9px 18px rgba(242, 187, 66, 0.3), inset 0 1px rgba(255, 255, 255, 0.42);
+}
+
+.btn-primary:hover,
+.admin-primary:hover,
+#payBtn:hover,
+.filter-actions .btn-primary:hover,
+.save-profile-btn:hover,
+.plan-btn:hover {
+  color: var(--button-ink) !important;
+  background: linear-gradient(135deg, #ffe7a5, #e6ad37);
+  box-shadow: 0 13px 25px rgba(242, 187, 66, 0.4);
+}
+
+.btn-secondary,
+.btn-outline,
+.admin-secondary,
+.btn-like {
+  color: #f8fbff;
+  border-color: var(--line-strong);
+  background: rgba(4, 48, 72, 0.86);
+}
+
+.btn-secondary:hover,
+.btn-outline:hover,
+.admin-secondary:hover,
+.btn-like:hover:not(:disabled) {
+  color: #fff;
+  background: rgba(9, 67, 93, 0.96);
+}
+
+.btn-warning {
+  color: var(--button-ink);
+  border-color: #f8d16b;
+  background: #f5c659;
+}
+
+.form-control,
+form input:not([type="checkbox"]):not([type="radio"]),
+form select,
+form textarea {
+  border-color: rgba(242, 187, 66, 0.5);
+  color: #f8fbff;
+  background: rgba(2, 31, 49, 0.9);
+}
+
+form input::placeholder,
+form textarea::placeholder {
+  color: #9fb8c8;
+}
+
+form select option {
+  color: #f8fbff;
+  background: #062b43;
+}
+
+.form-control:focus,
+form input:focus,
+form select:focus,
+form textarea:focus {
+  border-color: var(--purple);
+  background: #06334d;
+  box-shadow: 0 0 0 4px rgba(242, 187, 66, 0.18);
+}
+
+form input[type="checkbox"],
+form input[type="radio"] {
+  accent-color: var(--purple);
+}
+
+.alert {
+  border-color: var(--line);
+  color: #edf7fb;
+  background: rgba(4, 43, 64, 0.92);
+}
+
+.notification-badge,
+.badge.bg-light {
+  color: #fff !important;
+  background: #d3484f !important;
+  box-shadow: 0 0 10px rgba(211, 72, 79, 0.48);
+}
+
+/* Titres et surfaces de la même famille que les écrans de référence */
+.page-header h1,
+.profile-top .pseudo,
+.profile-title,
+.edit-header h1,
+.likes-page .page-header h1,
+.messages-header h1,
+.admin-title {
+  background: linear-gradient(90deg, #fff 0 48%, #f4c34d 64%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.page-header p,
+.profile-header p,
+.edit-header p,
+.likes-page .page-header p,
+.messages-header p,
+.admin-subtitle {
+  color: #d3e1eb;
+}
+
+.hero-section,
+.home-container .card,
+.auth-card,
+.login-container,
+main.container > .container,
+.edit-page .card.panel,
+.profile-page .card.panel,
+.messages-page .card.panel,
+.admin-card,
+.admin-panel,
+.account-status-card,
+.abo-hero,
+.features-card,
+.summary-card,
+.subscription-card,
+.profiles-grid .profile-card,
+.likes-page .profile-card,
+.filter-card,
+.col-md-4,
+.col-md-8 {
+  border-color: var(--line-strong);
+  background: linear-gradient(132deg, rgba(4, 48, 73, 0.97), rgba(2, 29, 47, 0.95));
+  box-shadow: var(--shadow);
+}
+
+.hero-section::after,
+.auth-card::after,
+.login-container::after,
+main.container > .container::after,
+.abo-hero::after {
+  background: radial-gradient(ellipse, rgba(242, 187, 66, 0.78) 0 28%, rgba(255, 217, 120, 0.42) 29% 42%, transparent 53%);
+}
+
+.home-container .card::after {
+  background: rgba(242, 187, 66, 0.28);
+}
+
+.profile-page .card.panel::before,
+.profile-page .card.panel::after,
+.edit-page .card.panel::after {
+  background: radial-gradient(ellipse, transparent 0 37%, rgba(255, 217, 120, 0.4) 40% 48%, rgba(242, 187, 66, 0.7) 49% 62%, transparent 65%);
+}
+
+.filter-group,
+.info-item,
+.meta-item,
+.desc-text,
+.bio-text,
+.conversation-card,
+.status-item,
+.status-feature,
+.feature,
+.admin-action,
+.admin-role-option,
+.col-md-4 .card,
+.subscription-card.featured {
+  border-color: rgba(242, 187, 66, 0.42);
+  color: #f8fbff;
+  background: rgba(4, 48, 72, 0.88);
+}
+
+.filter-group:hover,
+.conversation-card:hover,
+.admin-action:hover,
+.admin-role-option:hover,
+.admin-role-option:has(.admin-role-checkbox:checked),
+.subscription-card:hover,
+.subscription-card.selected {
+  background: rgba(8, 65, 91, 0.96);
+}
+
+.filter-group select {
+  border-color: rgba(242, 187, 66, 0.58);
+  color: #f8fbff;
+  background: rgba(2, 31, 49, 0.92);
+}
+
+.filter-group select option {
+  color: #f8fbff;
+  background: #062b43;
+}
+
+.filter-header h2,
+.panel-title,
+.sub-title,
+.auth-header h1,
+.login-container h1,
+.home-container .card h2,
+.admin-toolbar h2,
+.features-title,
+.summary-title,
+.status-title,
+.plan-name,
+.messages-page .panel-title,
+.chat-title h2,
+.chat-empty h2 {
+  color: #fff;
+}
+
+.highlight,
+.hero-section .highlight,
+.hero-tag,
+.offer-title,
+.offer-rank,
+.stat-value,
+.admin-kicker,
+.admin-card strong,
+.plan-price,
+.summary-price,
+.hero-title span {
+  color: var(--purple-light);
+}
+
+.hero-tag,
+.status-badge.basic,
+.hero-badge {
+  border-color: rgba(242, 187, 66, 0.72);
+  color: var(--purple-light);
+  background: rgba(242, 187, 66, 0.12);
+}
+
+.status-badge.premium,
+.plan-badge,
+.premium-badge-header,
+.premium-dot,
+.conversation-user-avatar {
+  color: var(--button-ink);
+  border-color: #f8d16b;
+  background: linear-gradient(135deg, #ffdc79, #d99a23);
+  box-shadow: 0 0 10px rgba(242, 187, 66, 0.25);
+}
+
+.avatar,
+.photo-thumbnail,
+.conversations-panel .avatar,
+.col-md-4 .card img,
+.card-header img {
+  border-color: var(--purple);
+  background: #031f33;
+  box-shadow: 0 0 16px rgba(242, 187, 66, 0.24);
+}
+
+.divider,
+.messages-page .divider {
+  background: linear-gradient(90deg, rgba(242, 187, 66, 0.12), rgba(242, 187, 66, 0.88), rgba(242, 187, 66, 0.12));
+  border-color: rgba(242, 187, 66, 0.42);
+  box-shadow: 0 0 8px rgba(242, 187, 66, 0.24);
+}
+
+.info-label,
+.meta-label,
+.admin-table th,
+.admin-table a,
+.admin-button,
+.conversation-state,
+.premium-text,
+.profile-form .form-text,
+.status-item span,
+.summary-label,
+.pay-note {
+  color: var(--purple-light);
+}
+
+.info-value,
+.meta-value,
+.avatar-name,
+.name,
+.conv-meta .pseudo,
+.who,
+.admin-table td strong,
+.admin-role-name,
+.conversation-user {
+  color: #fff;
+}
+
+.meta,
+.city,
+.search,
+.bio,
+.profile-form .form-text,
+.auth-header p,
+.checkbox-wrapper,
+.auth-footer,
+.login-footer p,
+.home-container .card p,
+.hero-section .lead,
+.offer-note,
+.offer-remaining,
+.status-description,
+.hero-text,
+.plan-desc,
+.feature,
+.status-feature,
+.conv-meta .sub,
+.chat-title p,
+.message-meta,
+.messages-page .empty,
+.chat-empty,
+.admin-card small,
+.admin-action span,
+.admin-field-help,
+.admin-role-description,
+.conversation-user small,
+.conversation-detail-header p,
+.admin-empty,
+.admin-empty-cell,
+.conversations-placeholder p {
+  color: #c9d9e4;
+}
+
+.pill,
+.premium-badge-header,
+.conversation-state,
+.conversations-panel-heading > span {
+  background: rgba(242, 187, 66, 0.2);
+}
+
+/* Messagerie : bleu doux pour la conversation reçue, or pour la conversation envoyée. */
+.bubble,
+.message,
+.message.text-start {
+  border-color: rgba(242, 187, 66, 0.38);
+  color: #f8fbff;
+  background: rgba(5, 49, 73, 0.94);
+}
+
+.my-message .bubble,
+.message.text-end {
+  border-color: #f7cf68;
+  color: var(--button-ink);
+  background: linear-gradient(135deg, #ffdc79, #d99a23);
+  box-shadow: 0 6px 14px rgba(242, 187, 66, 0.25);
+}
+
+.profile-lightbox,
+.gallery-locked {
+  background: rgba(0, 19, 32, 0.94);
+}
+
+.profile-lightbox-image {
+  border-color: var(--purple);
+  background: #031f33;
+  box-shadow: 0 0 28px rgba(242, 187, 66, 0.24);
+}
+
+.profile-lightbox-close,
+.profile-lightbox-nav {
+  border-color: #f8d16b;
+  color: var(--button-ink);
+  background: linear-gradient(135deg, #ffdc79, #d99a23);
+  box-shadow: 0 8px 20px rgba(0, 13, 25, 0.46), 0 0 12px rgba(242, 187, 66, 0.3);
+}
+
+@media (max-width: 700px) {
+  .site-header h1::after {
+    font-size: 0.56rem;
+  }
+}
