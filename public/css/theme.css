@@ -28,14 +28,11 @@
 
 body {
   background:
-    radial-gradient(ellipse 42rem 28rem at -8% 21%, rgba(66, 164, 185, 0.18), transparent 62%),
-    radial-gradient(ellipse 31rem 18rem at 91% 33%, rgba(242, 187, 66, 0.14), transparent 62%),
-    radial-gradient(ellipse 42rem 19rem at 71% 104%, rgba(18, 116, 146, 0.24), transparent 64%),
-    linear-gradient(120deg, #001b2d 0%, #003a57 48%, #001827 100%);
+    url("../images/backgrounds/Bleu3.png") center / cover fixed no-repeat !important;
 }
 
 body::before {
-  opacity: 0.72;
+  opacity: 0.28;
   background:
     linear-gradient(146deg, transparent 0 41%, rgba(242, 187, 66, 0.12) 41.2% 42.3%, transparent 42.7% 100%),
     linear-gradient(24deg, transparent 0 74%, rgba(242, 187, 66, 0.1) 74.2% 75.2%, transparent 75.6% 100%),
